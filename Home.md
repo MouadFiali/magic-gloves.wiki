@@ -125,7 +125,7 @@ Notre projet a considérablement avancé vers l'objectif de permettre aux person
 Pour la suite, nous envisageons plusieurs axes d'amélioration qui augmenteraient considérablement la portée et l'utilité de nos gants de traduction du langage des signes :
 
 - **Traduction en Audio** : Afin d'améliorer le produit, il serait utile d'intégrer une fonctionnalité de synthèse vocale qui convertirait le texte traduit en parole, rendant la communication encore plus accessible et naturelle.
-- **Traduction Inverse** : Un autre développement majeur serait la traduction de la langue orale en un language de vibration  pour permettre aux personnes sourdes une experience "auditive" à travers le touché, c'est un concept connu par le nom de "senses subsitution". Cela permettrait une conversation bidirectionnelle, où la parole peut être traduite en texte pour les personnes sourdes ou ayant des difficultés à entendre.
+- **Traduction Inverse** : Un autre développement majeur serait la traduction de la langue orale en un language de vibration  pour permettre aux personnes sourdes une experience "auditive" à travers le touché, c'est un concept connu par le nom de "senses subsitution".
 - **Portabilité** : Rendre le système autonome et portable via une application mobile qui pourrait effectuer le traitement et la traduction sans nécessiter un ordinateur.
 - **Vocabulaire Élargi** : Étendre la base de données du modèle d'IA pour couvrir un vocabulaire plus large, afin de pouvoir traduire une variété de phrases et d'expressions plus étendue.
 
