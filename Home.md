@@ -6,6 +6,8 @@ Notre projet vise à créer un pont de communication pour les personnes sourdes,
 
 ## Table des matières
 - [Description](#description)
+- [Table des matières](#table-des-matières)
+- [Membres de l'Équipe](#membres-de-léquipe)
 - [Problématique](#problématique)
 - [Matériel Utilisé](#matériel-utilisé)
 - [Collecte de Données](#collecte-de-données)
