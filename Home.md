@@ -118,7 +118,7 @@ Concernant le budget horaire, avec une considération approximative des temps de
 
 ## Bilan
 
-Notre projet a considérablement avancé vers l'objectif de permettre aux personnes sourdes ou muettes de communiquer via le langage des signes traduit en texte. La précision de traduction de 99% témoigne de l'efficacité des gants et du modèle d'IA que nous avons développés. Les résultats encourageants soulignent le potentiel d'amélioration et de commercialisation futur.
+Notre projet a considérablement avancé vers l'objectif de permettre aux personnes sourdes ou muettes de communiquer via le langage des signes traduit en texte. La précision de traduction de 99% témoigne de l'efficacité des gants et du modèle d'IA que nous avons développés. Cependant, une telle précision est souvent problématique parce qu'elle peut cacher des problèmes sou jacents, que nous avons essayer d'adresser à travers nos différents "notebooks". Plus de détails sur le volet d'intelligence artificielle peut être trouvé sur la page suivante : [Magic Gloves](https://mouadfiali.github.io/magic-gloves/) .Les résultats encourageants soulignent le potentiel d'amélioration et de commercialisation futur.
 
 ## Pistes d'Amélioration
 
