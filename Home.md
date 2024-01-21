@@ -91,7 +91,7 @@ Voici le déroulement typique d'utilisation de nos gants de traduction du langag
 
 Voici une vidéo de démonstration de notre projet (Cliquer sur l'image pour accéder à la vidéo) :
 
-[![Vidéo de démonstration](/images/app.png)](https://drive.google.com/file/d/1rZYFMr-MuG-sYjRMZ9x--nTnDmlXHhr3/view?usp=sharing)
+<a href="https://drive.google.com/file/d/1rZYFMr-MuG-sYjRMZ9x--nTnDmlXHhr3/view?usp=sharing" alt="Vidéo de démonstration"><img src="https://github.com/MouadFiali/magic-gloves/blob/main/images/app.png"></a>
 
 ## Budget
 
